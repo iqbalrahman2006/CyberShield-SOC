@@ -1,0 +1,115 @@
+# CyberShield Model Zoo & Hyperparameter Configurations
+models:
+  spec_net_cic17:
+    model_id: "spec_net_cic17"
+    dataset_id: "DS-01"
+    architecture: "RandomForestClassifier"
+    params:
+      n_estimators: 100
+      max_depth: 16
+      min_samples_split: 5
+      class_weight: "balanced"
+      random_state: 42
+      n_jobs: -1
+    calibration:
+      method: "sigmoid"
+      cv: "prefit"
+
+  spec_net_unsw15:
+    model_id: "spec_net_unsw15"
+    dataset_id: "DS-02"
+    architecture: "LGBMClassifier"
+    params:
+      n_estimators: 150
+      learning_rate: 0.05
+      num_leaves: 31
+      subsample: 0.8
+      colsample_bytree: 0.8
+      random_state: 42
+      n_jobs: -1
+    calibration:
+      method: "sigmoid"
+      cv: "prefit"
+
+  spec_net_nslkdd:
+    model_id: "spec_net_nslkdd"
+    dataset_id: "DS-03"
+    architecture: "LogisticRegression"
+    params:
+      C: 1.0
+      penalty: "l2"
+      solver: "lbfgs"
+      max_iter: 1000
+      random_state: 42
+    calibration:
+      method: "sigmoid"
+      cv: "prefit"
+
+  spec_iot_bot:
+    model_id: "spec_iot_bot"
+    dataset_id: "DS-04"
+    architecture: "ExtraTreesClassifier"
+    params:
+      n_estimators: 100
+      max_depth: 18
+      random_state: 42
+      n_jobs: -1
+    calibration:
+      method: "sigmoid"
+      cv: "prefit"
+
+  spec_iot_ton:
+    model_id: "spec_iot_ton"
+    dataset_id: "DS-05"
+    architecture: "XGBClassifier"
+    params:
+      n_estimators: 150
+      learning_rate: 0.05
+      max_depth: 6
+      subsample: 0.8
+      colsample_bytree: 0.8
+      random_state: 42
+      n_jobs: -1
+    calibration:
+      method: "sigmoid"
+      cv: "prefit"
+
+  spec_web_url:
+    model_id: "spec_web_url"
+    dataset_id: "DS-06"
+    architecture: "RandomForestClassifier"
+    params:
+      n_estimators: 100
+      max_depth: 16
+      random_state: 42
+      n_jobs: -1
+    calibration:
+      method: "sigmoid"
+      cv: "prefit"
+
+  spec_web_phish:
+    model_id: "spec_web_phish"
+    dataset_id: "DS-07"
+    architecture: "LGBMClassifier"
+    params:
+      n_estimators: 100
+      learning_rate: 0.08
+      num_leaves: 20
+      random_state: 42
+      n_jobs: -1
+    calibration:
+      method: "sigmoid"
+      cv: "prefit"
+
+  spec_mem_mal:
+    model_id: "spec_mem_mal"
+    dataset_id: "DS-08"
+    architecture: "RandomForestClassifier"
+    params:
+      n_estimators: 120
+      max_depth: 16
+      random_state: 42
+      n_jobs: -1
+    calibration:
+      method: "sigmoid"
+      cv: "prefit"

@@ -1,0 +1,43 @@
+{
+  "model_id": "spec_net_nslkdd",
+  "dataset_id": "DS-03",
+  "domain": "ENTERPRISE_NETFLOW",
+  "architecture": "LogisticRegression",
+  "features_count": 6377,
+  "metrics": {
+    "accuracy": 0.3168,
+    "precision_macro": 0.3216,
+    "recall_macro": 0.3205,
+    "f1_macro": 0.2806,
+    "f1_weighted": 0.3014,
+    "roc_auc": 0.5444,
+    "pr_auc": 0.0,
+    "brier_score": 0.0,
+    "confusion_matrix": [
+      [
+        11,
+        14,
+        2,
+        14
+      ],
+      [
+        5,
+        11,
+        1,
+        7
+      ],
+      [
+        3,
+        5,
+        1,
+        9
+      ],
+      [
+        3,
+        6,
+        0,
+        9
+      ]
+    ]
+  }
+}

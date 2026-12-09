@@ -1,0 +1,31 @@
+# Virtual Environments
+.venv/
+venv/
+env/
+
+# Python Bytecode & Test Caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Environment Secrets & Credentials
+.env
+.env.*
+*.pem
+*.key
+
+# Runtime Logs & Temporary Files
+logs/
+*.log
+*.tmp
+*.bak
+
+# OS Artifacts
+.DS_Store
+Thumbs.db
+desktop.ini

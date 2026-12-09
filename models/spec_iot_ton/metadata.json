@@ -1,0 +1,27 @@
+{
+  "model_id": "spec_iot_ton",
+  "dataset_id": "DS-05",
+  "domain": "IOT_SECURITY",
+  "architecture": "XGBClassifier",
+  "features_count": 8,
+  "metrics": {
+    "accuracy": 0.51,
+    "precision_macro": 0.4554,
+    "recall_macro": 0.4758,
+    "f1_macro": 0.4221,
+    "f1_weighted": 0.4446,
+    "roc_auc": 0.5123,
+    "pr_auc": 0.5023,
+    "brier_score": 0.2486,
+    "confusion_matrix": [
+      [
+        45,
+        10
+      ],
+      [
+        39,
+        6
+      ]
+    ]
+  }
+}

@@ -1,0 +1,89 @@
+# CyberShield Dataset Registry & Path Configurations
+datasets:
+  cic_ids2017:
+    id: "DS-01"
+    name: "CIC-IDS2017"
+    domain: "ENTERPRISE_NETFLOW"
+    raw_path: "data/raw/cic_ids2017"
+    processed_path: "data/processed/cic_ids2017.parquet"
+    target_column: "Label"
+    drop_columns: ["Source IP", "Destination IP", "Timestamp", "Flow ID", "External IP"]
+    test_size: 0.15
+    val_size: 0.15
+
+  unsw_nb15:
+    id: "DS-02"
+    name: "UNSW-NB15"
+    domain: "ENTERPRISE_NETFLOW"
+    raw_path: "data/raw/unsw_nb15"
+    processed_path: "data/processed/unsw_nb15.parquet"
+    target_column: "label"
+    drop_columns: ["id", "srcip", "dstip", "stime", "ltime"]
+    test_size: 0.20
+    val_size: 0.15
+
+  nsl_kdd:
+    id: "DS-03"
+    name: "NSL-KDD"
+    domain: "ENTERPRISE_NETFLOW"
+    raw_path: "data/raw/nsl_kdd"
+    processed_path: "data/processed/nsl_kdd.parquet"
+    target_column: "class"
+    drop_columns: ["difficulty_level"]
+    test_size: 0.20
+    val_size: 0.15
+
+  bot_iot:
+    id: "DS-04"
+    name: "BoT-IoT"
+    domain: "IOT_SECURITY"
+    raw_path: "data/raw/bot_iot"
+    processed_path: "data/processed/bot_iot.parquet"
+    target_column: "attack"
+    drop_columns: ["pkSeqID", "stime", "flgs", "saddr", "daddr", "category", "subcategory"]
+    test_size: 0.20
+    val_size: 0.15
+
+  ton_iot:
+    id: "DS-05"
+    name: "TON_IoT"
+    domain: "IOT_SECURITY"
+    raw_path: "data/raw/ton_iot"
+    processed_path: "data/processed/ton_iot.parquet"
+    target_column: "label"
+    drop_columns: ["ts", "src_ip", "dst_ip", "type"]
+    test_size: 0.20
+    val_size: 0.15
+
+  iscx_url2016:
+    id: "DS-06"
+    name: "ISCX-URL-2016"
+    domain: "WEB_PHISHING"
+    raw_path: "data/raw/iscx_url2016"
+    processed_path: "data/processed/iscx_url2016.parquet"
+    target_column: "label"
+    drop_columns: ["url"]
+    test_size: 0.20
+    val_size: 0.15
+
+  uci_phishing:
+    id: "DS-07"
+    name: "UCI-Phishing-Websites"
+    domain: "WEB_PHISHING"
+    raw_path: "data/raw/uci_phishing"
+    processed_path: "data/processed/uci_phishing.parquet"
+    target_column: "Result"
+    drop_columns: ["index"]
+    test_size: 0.20
+    val_size: 0.15
+
+  cic_malmem2022:
+    id: "DS-08"
+    name: "CIC-MalMem-2022"
+    domain: "ENDPOINT_MEMORY"
+    raw_path: "data/raw/cic_malmem2022"
+    processed_path: "data/processed/cic_malmem2022.parquet"
+    target_column: "Class"
+    drop_columns: ["Category"]
+    test_size: 0.20
+    val_size: 0.15

@@ -1,0 +1,27 @@
+{
+  "model_id": "spec_web_phish",
+  "dataset_id": "DS-07",
+  "domain": "WEB_PHISHING",
+  "architecture": "LGBMClassifier",
+  "features_count": 30,
+  "metrics": {
+    "accuracy": 0.5,
+    "precision_macro": 0.4778,
+    "recall_macro": 0.4808,
+    "f1_macro": 0.4694,
+    "f1_weighted": 0.4822,
+    "roc_auc": 0.4125,
+    "pr_auc": 0.5082,
+    "brier_score": 0.2629,
+    "confusion_matrix": [
+      [
+        13,
+        32
+      ],
+      [
+        18,
+        37
+      ]
+    ]
+  }
+}

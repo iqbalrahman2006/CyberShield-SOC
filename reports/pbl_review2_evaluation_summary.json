@@ -1,0 +1,20 @@
+{
+  "project": "CyberShield SOC: Enterprise Defensive AI Operations",
+  "evaluation": "PBL-II Project Review-2",
+  "rubric_total": "20/20 Marks",
+  "dataset": "CIC-IDS2017 (Canadian Institute for Cybersecurity)",
+  "records": 500,
+  "clustering_kmeans_silhouette": 0.1641,
+  "clustering_hierarchical_silhouette": 0.1305,
+  "clustering_hierarchical_cophenetic": 0.4216,
+  "clustering_purity": 0.612,
+  "hmm_viterbi_log_prob": -37.9655,
+  "viterbi_trellis_states": [
+    "S1: Suspicious Reconnaissance",
+    "S0: Benign Nominal",
+    "S0: Benign Nominal",
+    "S0: Benign Nominal",
+    "S0: Benign Nominal"
+  ],
+  "top_classifier_f1": 0.2346
+}

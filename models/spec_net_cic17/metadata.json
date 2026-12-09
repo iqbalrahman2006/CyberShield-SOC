@@ -1,0 +1,43 @@
+{
+  "model_id": "spec_net_cic17",
+  "dataset_id": "DS-01",
+  "domain": "ENTERPRISE_NETFLOW",
+  "architecture": "RandomForestClassifier",
+  "features_count": 10,
+  "metrics": {
+    "accuracy": 0.61,
+    "precision_macro": 0.1525,
+    "recall_macro": 0.25,
+    "f1_macro": 0.1894,
+    "f1_weighted": 0.4622,
+    "roc_auc": 0.4775,
+    "pr_auc": 0.0,
+    "brier_score": 0.0,
+    "confusion_matrix": [
+      [
+        61,
+        0,
+        0,
+        0
+      ],
+      [
+        19,
+        0,
+        0,
+        0
+      ],
+      [
+        10,
+        0,
+        0,
+        0
+      ],
+      [
+        10,
+        0,
+        0,
+        0
+      ]
+    ]
+  }
+}

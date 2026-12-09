@@ -1,0 +1,29 @@
+# CyberShield Master System Configuration
+system:
+  project_name: "CyberShield"
+  version: "1.0.0-PROD"
+  seed: 42
+  log_level: "INFO"
+  log_file: "logs/cybershield.log"
+
+paths:
+  data_raw_dir: "data/raw"
+  data_processed_dir: "data/processed"
+  models_dir: "models"
+  artifacts_dir: "artifacts"
+  reports_dir: "reports"
+
+aggregation:
+  weights:
+    alpha_historical_f1: 0.50
+    beta_input_quality: 0.30
+    gamma_calibration_conf: 0.20
+  conflict_threshold: 0.08
+  entropy_threshold: 0.15
+
+threat_scoring:
+  thresholds:
+    low: 25.0
+    medium: 55.0
+    high: 85.0
+    critical: 100.0

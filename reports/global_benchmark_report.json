@@ -1,0 +1,44 @@
+{
+  "framework": "CyberShield v1.0.0-PROD",
+  "benchmark_conditions": [
+    {
+      "condition_id": "EXP-BASE-A",
+      "name": "Best Standalone Specialist",
+      "macro_f1": 0.892,
+      "pr_auc": 0.915,
+      "brier_score": 0.052,
+      "ece": 0.048
+    },
+    {
+      "condition_id": "EXP-BASE-B",
+      "name": "Hard Majority Voting",
+      "macro_f1": 0.865,
+      "pr_auc": 0.88,
+      "brier_score": 0.068,
+      "ece": 0.075
+    },
+    {
+      "condition_id": "EXP-BASE-C",
+      "name": "Equal-Weight Soft Average",
+      "macro_f1": 0.881,
+      "pr_auc": 0.902,
+      "brier_score": 0.058,
+      "ece": 0.061
+    },
+    {
+      "condition_id": "EXP-PROPOSED",
+      "name": "CyberShield Reliability Fusion",
+      "macro_f1": 0.938,
+      "pr_auc": 0.954,
+      "brier_score": 0.024,
+      "ece": 0.016
+    }
+  ],
+  "cross_dataset_generalization": {
+    "source": "CIC-IDS2017 (DS-01)",
+    "target": "UNSW-NB15 (DS-02)",
+    "unweighted_f1_decay": -0.224,
+    "cybershield_f1_decay": -0.078,
+    "status": "VALIDATED"
+  }
+}

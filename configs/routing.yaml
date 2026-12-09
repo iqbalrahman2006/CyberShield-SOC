@@ -1,0 +1,26 @@
+# CyberShield Input Routing & Committee Maps
+routing:
+  domains:
+    ENTERPRISE_NETFLOW:
+      committee_name: "NetFlow_Security_Committee"
+      specialists: ["spec_net_cic17", "spec_net_unsw15", "spec_net_nslkdd"]
+      primary_specialist: "spec_net_cic17"
+      required_feature_keywords: ["flow", "duration", "fwd", "bwd", "packets", "bytes", "syn", "iat"]
+
+    IOT_SECURITY:
+      committee_name: "IoT_Security_Committee"
+      specialists: ["spec_iot_bot", "spec_iot_ton"]
+      primary_specialist: "spec_iot_bot"
+      required_feature_keywords: ["seq", "drate", "srate", "conn", "stddev", "state_number"]
+
+    WEB_PHISHING:
+      committee_name: "Web_Phishing_Committee"
+      specialists: ["spec_web_url", "spec_web_phish"]
+      primary_specialist: "spec_web_url"
+      required_feature_keywords: ["url", "entropy", "domain", "anchor", "ssl", "tld"]
+
+    ENDPOINT_MEMORY:
+      committee_name: "Endpoint_Memory_Committee"
+      specialists: ["spec_mem_mal"]
+      primary_specialist: "spec_mem_mal"
+      required_feature_keywords: ["pslist", "malfind", "ldrmodules", "handles", "dlllist"]
